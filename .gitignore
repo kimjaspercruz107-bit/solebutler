@@ -1,0 +1,10 @@
+# Only the public pages go to GitHub.
+# Everything else stays on this computer, such as the booking code and the passwords in .env.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/style.css
+!/script.js
+!/logo.png
+!/img/
