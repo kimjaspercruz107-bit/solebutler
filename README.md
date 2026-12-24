@@ -6,7 +6,7 @@ The website of Sole Butler, a shoe cleaning business in Cabuyao, Laguna. Visitor
 
 ## About the preview
 
-This is an early look at the site, not its final address. GitHub can only show plain web pages, so the preview can't save bookings. Its form writes a message to send on Messenger or as a text instead. The full site shows a calendar with the open days and saves each booking.
+This is an early look at the site, not its final address. GitHub can only show plain web pages, so booking is a demo here: the open days are made up, and nothing is saved or sent. The full site shows the real open days and saves each booking.
 
 ## What is here
 
@@ -15,6 +15,7 @@ This is an early look at the site, not its final address. GitHub can only show p
 | `index.html` | All text, services and prices |
 | `style.css` | Colors and layout |
 | `script.js` | The sneaker brush, the price picker and the booking form |
+| `demo.js` | The demo booking, used only on this preview |
 | `img/` and `logo.png` | Pictures and the logo |
 
 Prices are written once, in `index.html`. The rest of the site reads them from there.

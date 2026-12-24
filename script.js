@@ -75,6 +75,7 @@ let own=false;/* the visitor has set the number of pairs */
 let net=false;/* book.php answers */
 let free={home:[],shoe:[]},day='',month='',drawn='';/* open days, the day chosen, the month on screen, what the calendar last drew */
 let ref='';/* number of the booking just made */
+let server=o=>fetch('book.php',o);/* demo.js takes its place on the GitHub preview */
 const pad=v=>String(v).padStart(2,'0'),soon=new Date();soon.setDate(soon.getDate()+2);
 date.min=`${soon.getFullYear()}-${pad(soon.getMonth()+1)}-${pad(soon.getDate())}`;
 const long=(d,year)=>new Date(d+'T00:00').toLocaleDateString('en-PH',{weekday:'long',month:'long',day:'numeric',year});
@@ -145,11 +146,11 @@ pairs.addEventListener('blur',()=>check('pairs',true));date.addEventListener('bl
 
 /* Send the booking. book.php checks every answer and sends back what needs fixing. */
 let busy=false;
-const loadDays=async()=>{try{const r=await fetch('book.php');if(!r.ok)throw r.status;free=await r.json();net=true;if(!ref)sec.classList.add('live')}catch{/* stay a message writer */}build()};
+const loadDays=async()=>{try{const r=await server();if(!r.ok)throw r.status;free=await r.json();net=true;if(!ref)sec.classList.add('live')}catch{/* stay a message writer */}build()};
 $('form').addEventListener('submit',async e=>{e.preventDefault();if(!net||busy)return;
  busy=true;tell('Sending your booking...');
  const data=new FormData($('form'));data.set('day',day);
- let a={};try{a=await(await fetch('book.php',{method:'POST',body:data})).json()}catch{}
+ let a={};try{a=await(await server({method:'POST',body:data})).json()}catch{}
  busy=false;
  const wrong=a.errors||{};FIELDS.forEach(id=>mark(id,wrong[id]||''));
  if(a.ref){tell('');return finish(a.ref)}
@@ -174,5 +175,6 @@ $('copy').onclick=e=>{stop(e)||copy()};$('fb').onclick=e=>{stop(e)||copy()};$('s
 /* The menu lists the services in the same order as the cards, after "Not sure". */
 all('.lv').forEach((card,i)=>card.querySelector('.btn').addEventListener('click',()=>{fresh();$('m-shoe').checked=true;$('cond').selectedIndex=i+1;all('#parts input').forEach(p=>p.checked=card.textContent.includes(p.value));build()}));
 $('book').addEventListener('click',()=>{fresh();$('m-home').checked=true;pairs.value=n.value;own=true;build()});
-calc();build();loadDays();
+calc();build();
+if(location.hostname.endsWith('.github.io'))import('./demo.js').then(m=>{server=m.default}).catch(()=>{}).then(loadDays);else loadDays();
 }
