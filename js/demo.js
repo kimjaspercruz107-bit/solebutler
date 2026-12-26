@@ -1,5 +1,5 @@
 /*
- * Demo booking, only for the GitHub preview, which has no server. script.js loads this file on github.io and nowhere else.
+ * Demo booking, only for the GitHub preview, which has no server. The booking page loads this file on github.io and nowhere else.
  * It answers in place of the booking server: made-up open days, the same checks, and a sample number. Nothing is saved or sent.
  */
 const booked=new Set();/* home service takes one visit a day, so a day booked in the demo stays crossed out until the page reloads */
@@ -22,11 +22,14 @@ const book=form=>{
  if(home)booked.add(get('day'));
  return{ref:'SB-DEMO',photos:form.getAll('photos[]').length}};
 
-/* Say that it is a demo above the form, on the button and on the ticket, and ask search engines to leave the preview out. */
-const $=i=>document.getElementById(i),note=text=>Object.assign(document.createElement('p'),{className:'demo',textContent:text});
-$('form').prepend(note('This is a demo. The open days are made up, and nothing is saved or sent. To book for real, send us a message.'));
+/* Say that it is a demo above the form, on the button and on the ticket */
+const $=i=>document.getElementById(i),note=text=>Object.assign(document.createElement('p'),{className:'notice',textContent:text});
+const top=note('This is a demo. The open days are made up, and nothing is saved or sent. To book for real, ');
+top.append(Object.assign(document.createElement('a'),{href:$('fb').href,target:'_blank',rel:'noopener',textContent:'send us a message'}),'.');
+$('form').prepend(top);
 $('send').textContent='Request booking (demo)';
-$('ref').after(note("Demo only: nothing was saved or sent. On the real site, this request would now be on Sole Butler's bookings page."));
-document.head.append(Object.assign(document.createElement('meta'),{name:'robots',content:'noindex'}));
+$('ref').after(note('This is a demo, so nothing was saved or sent. On the real site, a customer would now read this:'));
+/* The buttons beside the ticket would send a made-up booking to the real shop */
+$('quote').addEventListener('click',e=>{if(e.target.closest('.sent .ways>*,.sent .alt>*')){e.preventDefault();e.stopPropagation();$('st').textContent='This is a demo, so there is nothing to send.'}},true);
 
 export default async request=>new Response(JSON.stringify(request?book(request.body):days()));

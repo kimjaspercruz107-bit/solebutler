@@ -12,13 +12,14 @@ This is an early look at the site, not its final address. GitHub can only show p
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | The page, saved from the full site |
+| `index.html` | The main page, saved from the full site |
+| `booking/index.html` | The booking page, saved from the full site |
 | `css/style.css` | Colors and layout |
 | `js/script.js` | The sneaker brush, the price picker and the booking form |
 | `js/demo.js` | The demo booking, used only on this preview |
 | `img/` | Pictures and the logo |
 
-The full site makes this page from its database. So change text and prices there and save a new copy, instead of editing `index.html`.
+The full site makes these pages from its database. So change text and prices there and save new copies, instead of editing the `index.html` files.
 
 The booking code isn't in this repository, and `.gitignore` only lets the public files through. How to run and manage the full site is explained in `GUIDE.md`, which stays on the project computer.
 
@@ -28,6 +29,7 @@ Start the full site, then run this in the `public` folder of the project:
 
 ```
 curl.exe -s http://localhost:8084/ -o index.html
+curl.exe -s http://localhost:8084/booking/ -o booking/index.html
 git add -A
 git commit -m "Say what changed"
 git push

@@ -3,6 +3,9 @@
 !/.gitignore
 !/README.md
 !/index.html
+!/booking/
+/booking/*
+!/booking/index.html
 !/css/
 /css/bookings.css
 !/js/
