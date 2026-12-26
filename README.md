@@ -12,19 +12,22 @@ This is an early look at the site, not its final address. GitHub can only show p
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | All text, services and prices |
-| `style.css` | Colors and layout |
-| `script.js` | The sneaker brush, the price picker and the booking form |
-| `demo.js` | The demo booking, used only on this preview |
-| `img/` and `logo.png` | Pictures and the logo |
+| `index.html` | The page, saved from the full site |
+| `css/style.css` | Colors and layout |
+| `js/script.js` | The sneaker brush, the price picker and the booking form |
+| `js/demo.js` | The demo booking, used only on this preview |
+| `img/` | Pictures and the logo |
 
-Prices are written once, in `index.html`. The rest of the site reads them from there.
+The full site makes this page from its database. So change text and prices there and save a new copy, instead of editing `index.html`.
 
-The booking code isn't in this repository, and `.gitignore` only lets the public files through. How to run and manage the full site is explained in `GUIDE.md` in the project folder.
+The booking code isn't in this repository, and `.gitignore` only lets the public files through. How to run and manage the full site is explained in `GUIDE.md`, which stays on the project computer.
 
 ## Update the preview
 
+Start the full site, then run this in the `public` folder of the project:
+
 ```
+curl.exe -s http://localhost:8084/ -o index.html
 git add -A
 git commit -m "Say what changed"
 git push

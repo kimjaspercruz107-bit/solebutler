@@ -1,20 +1,21 @@
 <!DOCTYPE html>
+<!-- This page is made by index.php. index.html is only a saved copy of it, so make changes in index.php. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; form-action 'self'; base-uri 'none'">
 <title>Sole Butler shoe cleaning</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Shoe cleaning in Cabuyao, Laguna. Book a pickup, a drop-off, or home service for 4 to 20 pairs.">
 <meta property="og:title" content="Sole Butler shoe cleaning">
 <meta property="og:description" content="Your shoe, our boo. Book shoe cleaning or home service in Cabuyao, Laguna.">
 <meta name="theme-color" content="#0c0a09">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="img/logo.png">
 <link rel="preload" as="image" href="img/hero-clean.webp" imagesrcset="img/hero-clean-900.webp 900w, img/hero-clean.webp 1800w" imagesizes="(max-width:640px) 124vw, 80vw">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Sole Butler","description":"Home-based shoe cleaning with home service by booking","telephone":"+639566778063","address":{"@type":"PostalAddress","streetAddress":"Brgy. Mamatid","addressLocality":"Cabuyao","addressRegion":"Laguna","addressCountry":"PH"},"sameAs":["https://www.facebook.com/profile.php?id=61562088470539","https://www.instagram.com/sole_butler/"]}</script>
 </head>
 <body class="cta-on">
@@ -39,7 +40,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="bar">
- <a class="brand" href="#top"><img src="logo.png" alt="" width="44" height="44">Sole Butler</a>
+ <a class="brand" href="#top"><img src="img/logo.png" alt="" width="44" height="44">Sole Butler</a>
  <nav id="nav" aria-label="Main">
   <a href="#services">Services</a><a href="#how">How it works</a><a href="#home">Home service</a><a href="#delivery">Delivery</a>
  </nav>
@@ -54,7 +55,7 @@
  <div class="wash" id="wash">
   <div class="side c">
    <h1 class="mega"><span>Your shoe,</span> <span>our boo</span></h1>
-   <img class="shoe" src="img/hero-clean.webp" srcset="img/hero-clean-900.webp 900w, img/hero-clean.webp 1800w" sizes="(max-width:640px) 124vw, 80vw" width="1800" height="960" alt="Illustration of a spotless white sneaker wearing a black bow tie, served on a silver tray" fetchpriority="high">
+   <img class="shoe" src="img/hero-clean.webp" srcset="img/hero-clean-900.webp 900w, img/hero-clean.webp 1800w" sizes="(max-width:640px) 124vw, 80vw" width="1800" height="960" alt="Illustration of a spotless white sneaker served on a silver tray" fetchpriority="high">
   </div>
   <div class="side d" aria-hidden="true">
    <p class="mega"><span>Your shoe,</span> <span>our boo</span></p>
@@ -116,7 +117,7 @@
  </div>
  <div class="phone" role="img" aria-label="Sample chat: a customer sends photos of a dirty pair, Sole Butler marks the parts to be cleaned and replies with a Deep Clean quote">
   <div class="screen" aria-hidden="true">
-   <div class="top"><img src="logo.png" alt="" width="38" height="38"><div><b>Sole Butler</b><span>Sample chat</span></div></div>
+   <div class="top"><img src="img/logo.png" alt="" width="38" height="38"><div><b>Sole Butler</b><span>Sample chat</span></div></div>
    <div class="log">
     <div class="me two"><img src="img/chat-toe.webp" alt="" width="400" height="400" loading="lazy"><img src="img/chat-laces.webp" alt="" width="400" height="400" loading="lazy"></div>
     <p class="me">Hi! Can you still clean these?</p>
@@ -160,7 +161,7 @@
   <h2>Sealed, scented and sent back</h2>
   <p>Your cleaned pairs come sealed together with deodorizer balls and a loyalty card.</p>
   <dl>
-   <div><dt><svg class="ic"><use href="#i-truck"/></svg>We pick up and deliver</dt><dd>The delivery fee starts at ₱50 for addresses beyond 3 km of the store.</dd></div>
+   <div><dt><svg class="ic"><use href="#i-truck"/></svg>We pick up and deliver</dt><dd>Free within 3 km of the store, then ₱50 for each extra km. An address 5 km away pays ₱100, however many pairs you send.</dd></div>
    <div><dt><svg class="ic"><use href="#i-pin"/></svg>You drop off and collect</dt><dd>Bring your pairs to us in Brgy. Mamatid, Cabuyao. <a href="https://maps.app.goo.gl/fbEFNE2shDQsCBDn6" target="_blank" rel="noopener">Open in Google Maps</a></dd></div>
   </dl>
  </div>
@@ -177,6 +178,10 @@
     <div data-m="shoe"><label class="f" for="cond">Which clean do you need?</label><select id="cond" name="clean"><option value="">Not sure, please check my photos</option><option value="Basic Clean">Basic Clean (mild stains)</option><option value="Deep Clean">Deep Clean (hard stains, white pairs)</option><option value="Premium Clean">Premium Clean (suede, hiking, flooded, muddy, moldy)</option></select></div>
    </div>
    <fieldset class="full" data-m="shoe"><legend>Parts to clean <span>(optional)</span></legend><div class="opts" id="parts"><label><input type="checkbox" name="parts[]" id="p-Upper" value="Upper">Upper</label><label><input type="checkbox" name="parts[]" id="p-Midsole" value="Midsole">Midsole</label><label><input type="checkbox" name="parts[]" id="p-Outsole" value="Outsole">Outsole</label><label><input type="checkbox" name="parts[]" id="p-Laces" value="Laces">Laces</label></div></fieldset>
+   <fieldset class="full net" data-m="shoe"><legend>Photos of your pairs <span>(optional)</span></legend>
+    <div class="pics" id="pics"><label class="add"><svg class="ic"><use href="#i-camera"/></svg><span id="photos-l">Add photos</span><input type="file" id="photos" accept="image/*" multiple aria-describedby="photos-h photos-e"></label></div>
+    <p class="hint" id="photos-h">Up to 6. Show every part that needs cleaning, so we can tell you the price sooner.</p><p class="err" id="photos-e" role="alert"></p>
+   </fieldset>
    <fieldset class="full" data-m="shoe"><legend>Pickup and delivery</legend><div class="opts"><label><input type="radio" name="hand" id="h-sb" value="pickup" checked>Sole Butler picks up</label><label><input type="radio" name="hand" id="h-me" value="dropoff">I'll drop off and collect</label></div></fieldset>
    <fieldset class="full net" id="day" aria-describedby="day-h day-e"><legend id="day-l">Which day suits you?</legend>
     <div class="cal" id="cal">
@@ -189,6 +194,7 @@
    <div class="chat" data-m="home"><label class="f" for="date">Preferred date <span>(optional)</span></label><input class="t" id="date" type="date" aria-describedby="date-h date-e"><p class="hint" id="date-h">At least 2 days from today.</p><p class="err" id="date-e" role="alert"></p></div>
    <div><label class="f" for="name">Your name <span class="chat">(optional)</span></label><input class="t" id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
    <div class="net"><label class="f" for="phone">Mobile number</label><input class="t" id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+   <div class="full net"><label class="f" for="email">Email</label><input class="t" id="email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="email-h email-e"><p class="hint" id="email-h">For notices about this booking.</p><p class="err" id="email-e"></p></div>
    <div class="full" id="locbox"><label class="f" for="address"><em class="net">Full address</em><em class="chat">Your barangay and city <span>(optional)</span></em></label><input class="t" id="address" name="address" autocomplete="street-address" maxlength="200" aria-describedby="address-h address-e"><p class="hint net" id="address-h">House number, street, barangay and city.</p><p class="err" id="address-e"></p></div>
    <div class="full net"><label class="f" for="note">Anything we should know? <span>(optional)</span></label><input class="t" id="note" name="note" maxlength="300" autocomplete="off" aria-describedby="note-h"><p class="hint" id="note-h">Your best time, a landmark, or a stain to look at.</p></div>
   </form>
@@ -198,8 +204,9 @@
    <div class="tear">
     <h3 id="done-t"></h3>
     <ol class="steps">
-     <li data-m="shoe"><svg class="ic"><use href="#i-camera"/></svg><h3>Send your photos</h3><p>Copy the message, paste it in Messenger, and attach a photo of every part that needs cleaning.</p></li>
+     <li id="send-photos"><svg class="ic"><use href="#i-camera"/></svg><h3>Send your photos</h3><p>Copy the message, paste it in Messenger, and attach a photo of every part that needs cleaning.</p></li>
      <li><svg class="ic"><use href="#i-chat"/></svg><h3>Wait for our message</h3><p id="done-p"></p></li>
+     <li id="mine"><svg class="ic"><use href="#i-tag"/></svg><h3>If your plans change</h3><p><a>Open your booking page</a> to move or cancel it, up to the day itself. Save that link, because only you have it.</p></li>
     </ol>
     <button class="btn" id="again" type="button">Make another booking</button>
    </div>
@@ -225,7 +232,7 @@
 
 <footer>
  <div class="fin">
-  <p><img src="logo.png" alt="" width="64" height="64" loading="lazy">Home-based shoe cleaning in Brgy. Mamatid, Cabuyao, Laguna. Home service by booking.</p>
+  <p><img src="img/logo.png" alt="" width="64" height="64" loading="lazy">Home-based shoe cleaning in Brgy. Mamatid, Cabuyao, Laguna. Home service by booking.</p>
   <ul>
    <li><span>Call or text</span><a href="tel:+639566778063">0956 677 8063</a></li>
    <li><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=61562088470539" target="_blank" rel="noopener">Sole Butler</a></li>
@@ -238,6 +245,6 @@
 
 <div class="dock"><a class="btn" href="tel:+639566778063"><svg class="ic"><use href="#i-phone"/></svg>Call</a><a class="btn gold" href="#quote">Book now</a></div>
 
-<script src="script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
